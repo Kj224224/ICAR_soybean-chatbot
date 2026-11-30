@@ -1,0 +1,225 @@
+﻿{
+  "notice": "QUICK DEMO VERSION - PROTOTYPE ONLY - NDA PROTECTED. Real ICAR Soybean Chatbot build not included due to NDA. All data is synthetic / public.",
+  "questions": [
+    {
+      "id": 1,
+      "category": "soybean",
+      "difficulty": "Easy",
+      "question": "What is the recommended soybean seed rate per hectare?",
+      "expected_source": "03_soybean_seeding_sowing.pdf",
+      "expected_keywords": [
+        "75 kg/ha",
+        "seed rate"
+      ]
+    },
+    {
+      "id": 2,
+      "category": "soybean",
+      "difficulty": "Easy",
+      "question": "What is the standard NPK fertilizer dose for soybean?",
+      "expected_source": "04_soybean_fertilizer_harvest.pdf",
+      "expected_keywords": [
+        "20:60:20",
+        "NPK"
+      ]
+    },
+    {
+      "id": 3,
+      "category": "soybean",
+      "difficulty": "Easy",
+      "question": "Which insect transmits Yellow Mosaic Virus in soybean?",
+      "expected_source": "01_soybean_diseases.pdf",
+      "expected_keywords": [
+        "whitefly",
+        "Yellow Mosaic Virus"
+      ]
+    },
+    {
+      "id": 4,
+      "category": "soybean",
+      "difficulty": "Easy",
+      "question": "When is the ideal Kharif sowing time for rainfed soybean?",
+      "expected_source": "03_soybean_seeding_sowing.pdf",
+      "expected_keywords": [
+        "sowing time",
+        "late June"
+      ]
+    },
+    {
+      "id": 5,
+      "category": "soybean",
+      "difficulty": "Easy",
+      "question": "What causal fungus causes Soybean Rust?",
+      "expected_source": "01_soybean_diseases.pdf",
+      "expected_keywords": [
+        "Phakopsora pachyrhizi",
+        "Soybean Rust"
+      ]
+    },
+    {
+      "id": 6,
+      "category": "soybean",
+      "difficulty": "Medium",
+      "question": "Which soybean pest makes two parallel rings on the stem causing the upper shoot to wilt?",
+      "expected_source": "02_soybean_pests.pdf",
+      "expected_keywords": [
+        "Girdle Beetle",
+        "parallel"
+      ]
+    },
+    {
+      "id": 7,
+      "category": "soybean",
+      "difficulty": "Medium",
+      "question": "What leaf symptoms are caused by young Green Semilooper caterpillars?",
+      "expected_source": "02_soybean_pests.pdf",
+      "expected_keywords": [
+        "Green Semilooper",
+        "window-pane"
+      ]
+    },
+    {
+      "id": 8,
+      "category": "soybean",
+      "difficulty": "Medium",
+      "question": "What is the economic threshold level for spraying against Green Semilooper?",
+      "expected_source": "02_soybean_pests.pdf",
+      "expected_keywords": [
+        "20 percent",
+        "3 larvae"
+      ]
+    },
+    {
+      "id": 9,
+      "category": "soybean",
+      "difficulty": "Medium",
+      "question": "At what pod maturity percentage does full maturity (R8 stage) begin for harvesting soybean?",
+      "expected_source": "04_soybean_fertilizer_harvest.pdf",
+      "expected_keywords": [
+        "95 percent",
+        "R8 stage"
+      ]
+    },
+    {
+      "id": 10,
+      "category": "soybean",
+      "difficulty": "Medium",
+      "question": "What row-to-row and plant-to-plant spacing is recommended for Kharif soybean?",
+      "expected_source": "03_soybean_seeding_sowing.pdf",
+      "expected_keywords": [
+        "45 cm",
+        "spacing"
+      ]
+    },
+    {
+      "id": 11,
+      "category": "soybean",
+      "difficulty": "Hard",
+      "question": "Why is a small starter dose of nitrogen still applied at planting even though soybean fixes atmospheric nitrogen?",
+      "expected_source": "04_soybean_fertilizer_harvest.pdf",
+      "expected_keywords": [
+        "starter dose",
+        "nodulation"
+      ]
+    },
+    {
+      "id": 12,
+      "category": "soybean",
+      "difficulty": "Hard",
+      "question": "How can a farmer tell Soybean Rust lesions apart from bacterial pustules in the field?",
+      "expected_source": "01_soybean_diseases.pdf",
+      "expected_keywords": [
+        "bacterial pustules",
+        "abaxial"
+      ]
+    },
+    {
+      "id": 13,
+      "category": "soybean",
+      "difficulty": "Hard",
+      "question": "Why should mechanical threshers be run at lower cylinder rpm for soybean than for cereal crops?",
+      "expected_source": "04_soybean_fertilizer_harvest.pdf",
+      "expected_keywords": [
+        "350 to 400 rpm",
+        "splitting"
+      ]
+    },
+    {
+      "id": 14,
+      "category": "soybean",
+      "difficulty": "Hard",
+      "question": "What happens to mature soybean plants later in the season after Girdle Beetle larvae tunnel to the stem base?",
+      "expected_source": "02_soybean_pests.pdf",
+      "expected_keywords": [
+        "soil level",
+        "topple"
+      ]
+    },
+    {
+      "id": 15,
+      "category": "soybean",
+      "difficulty": "Hard",
+      "question": "How does delaying Kharif planting past mid-July impact potential soybean seed yield?",
+      "expected_source": "03_soybean_seeding_sowing.pdf",
+      "expected_keywords": [
+        "15 to 25 percent",
+        "mid-July"
+      ]
+    },
+    {
+      "id": 16,
+      "category": "distractor",
+      "difficulty": "Easy",
+      "question": "When is the Crown Root Initiation irrigation stage in wheat?",
+      "expected_source": "05_wheat_distractor.pdf",
+      "expected_keywords": [
+        "Crown Root Initiation",
+        "21 days"
+      ]
+    },
+    {
+      "id": 17,
+      "category": "distractor",
+      "difficulty": "Easy",
+      "question": "How old should rice nursery seedlings be before transplanting?",
+      "expected_source": "06_rice_distractor.pdf",
+      "expected_keywords": [
+        "21 to 25 days",
+        "transplanting"
+      ]
+    },
+    {
+      "id": 18,
+      "category": "distractor",
+      "difficulty": "Medium",
+      "question": "What are the symptoms of hopperburn caused by Brown Planthopper in rice?",
+      "expected_source": "06_rice_distractor.pdf",
+      "expected_keywords": [
+        "Brown Planthopper",
+        "hopperburn"
+      ]
+    },
+    {
+      "id": 19,
+      "category": "distractor",
+      "difficulty": "Medium",
+      "question": "What is the standard NPK fertilizer dose for irrigated wheat?",
+      "expected_source": "05_wheat_distractor.pdf",
+      "expected_keywords": [
+        "120:60:40",
+        "wheat"
+      ]
+    },
+    {
+      "id": 20,
+      "category": "distractor",
+      "difficulty": "Hard",
+      "question": "What water management practice in flooded paddy saves 20 to 30 percent water without cutting yield?",
+      "expected_source": "06_rice_distractor.pdf",
+      "expected_keywords": [
+        "Alternate Wetting and Drying",
+        "20 to 30 percent"
+      ]
+    }
+  ]
+}
